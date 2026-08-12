@@ -19,7 +19,7 @@ export function Contact() {
             <div>
               <span className="text-2xl">📍</span>
               <h3 className="mt-3 text-sm font-semibold text-forest-dark">Based In</h3>
-              <p className="mt-1 text-ink/60">Serving Surat and surrounding regions</p>
+              <p className="mt-1 text-ink/60">Serving Ahmedabad and surrounding regions</p>
               <p className="mt-2 font-semibold text-forest">Ahmedabad, Gujarat, India</p>
             </div>
           </div>
